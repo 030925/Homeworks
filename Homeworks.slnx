@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Week4/Week4.csproj" />
   <Project Path="Week5/Week5.csproj" />
+  <Project Path="Week6/Week6.csproj" Id="049a706a-5487-4ee6-8ad5-71ee2682c9d9" />
 </Solution>
