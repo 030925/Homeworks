@@ -62,3 +62,105 @@ var wagebax = Console.ReadLine();
 var wagebanew = int.Parse(wageba.ToString()) * int.Parse(wagebax);
 
 Console.WriteLine("Total: " + (mogebanew + frenew + wagebanew));
+
+Console.WriteLine("############################################################################");
+Console.WriteLine("HOMEWORK N4");
+
+//int[] dgeebi = new int[7];
+
+//for (int i = 0; i < 7; i++)
+//{
+//    dgeebi[i] = int.Parse(Console.ReadLine());
+//}
+
+var regularsalary = 10;
+var weekendsalary = 20;
+var regularovertime = 15;
+var weekendovertime = 30;
+
+Console.WriteLine("Enter worked hours for Monday: ");
+var mondayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Tuesday: ");
+var tuesdayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Wednesday: ");
+var wednesdayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Thursday: ");
+var thursdayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Friday: ");
+var fridayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Saturday: ");
+var saturdayhours = int.Parse(Console.ReadLine());
+Console.WriteLine("Enter worked hours for Sunday: ");
+var sundayhours = int.Parse(Console.ReadLine());
+
+
+
+int MondaySalary;
+int TuesdaySalary;
+int WednesdaySalary;
+int ThursdaySalary;
+int FridaySalary;
+int SaturdaySalary;
+int SundaySalary;
+
+if (mondayhours < 8)
+{
+    MondaySalary = mondayhours * regularsalary;
+}
+else
+{
+   MondaySalary = (8 * regularsalary) + ((mondayhours - 8) * regularovertime);
+}
+
+if (tuesdayhours < 8)
+{
+    TuesdaySalary = tuesdayhours * regularsalary;
+}
+else
+{
+    TuesdaySalary = (8 * regularsalary) + ((tuesdayhours - 8) * regularovertime);
+}
+if (wednesdayhours < 8)
+{
+    WednesdaySalary = wednesdayhours * regularsalary;
+}
+else
+{
+    WednesdaySalary = (8 * regularsalary) + ((wednesdayhours - 8) * regularovertime);
+}
+if (thursdayhours < 8)
+{
+    ThursdaySalary = thursdayhours * regularsalary;
+}
+else
+{
+    ThursdaySalary = (8 * regularsalary) + ((thursdayhours - 8) * regularovertime);
+}
+if (fridayhours < 8)
+{
+    FridaySalary = fridayhours * regularsalary;
+}
+else
+{
+    FridaySalary = (8 * regularsalary) + ((fridayhours - 8) * regularovertime);
+}
+if (saturdayhours < 8)
+{
+    SaturdaySalary = saturdayhours * weekendsalary;
+}
+else
+{
+    SaturdaySalary = (8 * weekendsalary) + ((saturdayhours - 8) * weekendovertime);
+}
+if (sundayhours < 8)
+{
+    SundaySalary = sundayhours * weekendsalary;
+}
+else
+{
+    SundaySalary = (8 * weekendsalary) + ((sundayhours - 8) * weekendovertime);
+}
+
+
+
+Console.WriteLine("Total $$$: " + (MondaySalary + TuesdaySalary + WednesdaySalary + ThursdaySalary + FridaySalary + SaturdaySalary + SundaySalary));    
